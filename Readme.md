@@ -81,6 +81,7 @@ Some sites use heavily customized widgets (certain Workday and Greenhouse setups
 ## Contributing
 
 Issues and pull requests are welcome. For site-specific problems, include the failing element's HTML and the console logs.
+
 🤝 Let's Connect
 LinkedIn: [Vaibhav Singhal](https://in.linkedin.com/in/vaibhav-singhal-iit-ropar)
 Email: vaibhavsinghal2808@gmail.com
